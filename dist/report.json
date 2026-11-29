@@ -1,17 +1,17 @@
 {
-  "version": 38,
-  "contentHash": "0ffe41648d27200764fea159d3462bcaa99ad24c41e71447c7e01296ed2d31c6",
+  "version": 39,
+  "contentHash": "747e0dfce23f1c3d0c8b097fde78abecc2e14f71146f51bd7fe924568f66200f",
   "sources": [
     {
       "key": "linarm",
       "repository": "Lin-arm/GKD_subscription",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 647,
+      "version": 648,
       "id": 667,
-      "apps": 1013,
-      "groups": 2546,
-      "kept": 2549,
+      "apps": 1014,
+      "groups": 2547,
+      "kept": 2550,
       "duplicatesRemoved": 0,
       "globalGroupsIgnored": 0
     },
@@ -5094,6 +5094,12 @@
       "app": "com.fanli.android.apps",
       "upstreamKey": 3,
       "key": 2879
+    },
+    {
+      "source": "linarm",
+      "app": "com.feeyo.vz.pro.cdm",
+      "upstreamKey": 1,
+      "key": 2963
     },
     {
       "source": "linarm",
@@ -17210,7 +17216,7 @@
       "key": 2865
     }
   ],
-  "apps": 1019,
-  "appGroups": 2858,
+  "apps": 1020,
+  "appGroups": 2859,
   "globalGroups": 3
 }

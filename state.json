@@ -1,5 +1,5 @@
 {
-  "next": 2963,
+  "next": 2964,
   "keys": {
     "[\"category\",\"linarm\",0]": 1,
     "[\"category\",\"linarm\",1]": 2,
@@ -2962,6 +2962,7 @@
     "[\"group\",\"linarm\",\"com.xueqiu.android\",6]": 2959,
     "[\"group\",\"linarm\",\"com.xueqiu.android\",7]": 2960,
     "[\"group\",\"linarm\",\"com.dragon.read\",22]": 2961,
-    "[\"group\",\"linarm\",\"com.jingdong.app.mall\",18]": 2962
+    "[\"group\",\"linarm\",\"com.jingdong.app.mall\",18]": 2962,
+    "[\"group\",\"linarm\",\"com.feeyo.vz.pro.cdm\",1]": 2963
   }
 }
