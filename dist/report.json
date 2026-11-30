@@ -1,17 +1,17 @@
 {
-  "version": 39,
-  "contentHash": "747e0dfce23f1c3d0c8b097fde78abecc2e14f71146f51bd7fe924568f66200f",
+  "version": 40,
+  "contentHash": "42722e5691c5adc7a82761d71abda41a43338f7315a664b1d5cf4e0e5157a12e",
   "sources": [
     {
       "key": "linarm",
       "repository": "Lin-arm/GKD_subscription",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 648,
+      "version": 649,
       "id": 667,
       "apps": 1014,
-      "groups": 2547,
-      "kept": 2550,
+      "groups": 2548,
+      "kept": 2551,
       "duplicatesRemoved": 0,
       "globalGroupsIgnored": 0
     },
@@ -1224,6 +1224,12 @@
       "app": "com.tencent.mobileqq",
       "upstreamKey": 24,
       "key": 199
+    },
+    {
+      "source": "linarm",
+      "app": "com.tencent.mobileqq",
+      "upstreamKey": 25,
+      "key": 2964
     },
     {
       "source": "linarm",
@@ -17217,6 +17223,6 @@
     }
   ],
   "apps": 1020,
-  "appGroups": 2859,
+  "appGroups": 2860,
   "globalGroups": 3
 }
