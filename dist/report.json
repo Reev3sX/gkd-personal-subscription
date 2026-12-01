@@ -1,17 +1,17 @@
 {
-  "version": 40,
-  "contentHash": "42722e5691c5adc7a82761d71abda41a43338f7315a664b1d5cf4e0e5157a12e",
+  "version": 41,
+  "contentHash": "6516f89c76a2fca5b0b58a061b2d770f00956880c28176a3df7020c12ea77cfa",
   "sources": [
     {
       "key": "linarm",
       "repository": "Lin-arm/GKD_subscription",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 649,
+      "version": 650,
       "id": 667,
       "apps": 1014,
-      "groups": 2548,
-      "kept": 2551,
+      "groups": 2551,
+      "kept": 2554,
       "duplicatesRemoved": 0,
       "globalGroupsIgnored": 0
     },
@@ -3354,6 +3354,12 @@
       "app": "tv.danmaku.bili",
       "upstreamKey": 34,
       "key": 2912
+    },
+    {
+      "source": "linarm",
+      "app": "tv.danmaku.bili",
+      "upstreamKey": 35,
+      "key": 2965
     },
     {
       "source": "linarm",
@@ -7083,6 +7089,12 @@
     },
     {
       "source": "linarm",
+      "app": "com.kuaishou.nebula",
+      "upstreamKey": 11,
+      "key": 2966
+    },
+    {
+      "source": "linarm",
       "app": "com.dewmobile.kuaiya",
       "upstreamKey": 1,
       "key": 1127
@@ -10548,6 +10560,12 @@
       "app": "com.sina.weibo",
       "upstreamKey": 30,
       "key": 2956
+    },
+    {
+      "source": "linarm",
+      "app": "com.sina.weibo",
+      "upstreamKey": 31,
+      "key": 2967
     },
     {
       "source": "linarm",
@@ -17223,6 +17241,6 @@
     }
   ],
   "apps": 1020,
-  "appGroups": 2860,
+  "appGroups": 2863,
   "globalGroups": 3
 }
