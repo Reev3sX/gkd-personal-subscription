@@ -1,17 +1,17 @@
 {
-  "version": 41,
-  "contentHash": "6516f89c76a2fca5b0b58a061b2d770f00956880c28176a3df7020c12ea77cfa",
+  "version": 42,
+  "contentHash": "25fe077cc8ab563c0a1f24ba0ebc8d08ec5a4bf047e7a2456d6396fcd350925c",
   "sources": [
     {
       "key": "linarm",
       "repository": "Lin-arm/GKD_subscription",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 650,
+      "version": 652,
       "id": 667,
-      "apps": 1014,
-      "groups": 2551,
-      "kept": 2554,
+      "apps": 1019,
+      "groups": 2558,
+      "kept": 2561,
       "duplicatesRemoved": 0,
       "globalGroupsIgnored": 0
     },
@@ -78,6 +78,12 @@
       "app": "com.attempt.afusekt",
       "upstreamKey": 1,
       "key": 17
+    },
+    {
+      "source": "linarm",
+      "app": "dulang.chatai.can",
+      "upstreamKey": 1,
+      "key": 2968
     },
     {
       "source": "linarm",
@@ -1563,6 +1569,12 @@
     },
     {
       "source": "linarm",
+      "app": "com.xlkj.international.sunri",
+      "upstreamKey": 1,
+      "key": 2969
+    },
+    {
+      "source": "linarm",
       "app": "com.tmobile.tuesdays",
       "upstreamKey": 1,
       "key": 249
@@ -2256,6 +2268,12 @@
       "app": "dxwt.questionnaire.ui",
       "upstreamKey": 0,
       "key": 350
+    },
+    {
+      "source": "linarm",
+      "app": "com.pangqing.weiqi101app",
+      "upstreamKey": 1,
+      "key": 2970
     },
     {
       "source": "linarm",
@@ -3645,6 +3663,12 @@
     },
     {
       "source": "linarm",
+      "app": "com.xcgl.chengla",
+      "upstreamKey": 1,
+      "key": 2971
+    },
+    {
+      "source": "linarm",
       "app": "com.lion.market",
       "upstreamKey": 1,
       "key": 577
@@ -3726,6 +3750,18 @@
       "app": "com.kuangxiangciweimao.novel",
       "upstreamKey": 2,
       "key": 590
+    },
+    {
+      "source": "linarm",
+      "app": "com.kuangxiangciweimao.novel",
+      "upstreamKey": 3,
+      "key": 2972
+    },
+    {
+      "source": "linarm",
+      "app": "com.kuangxiangciweimao.novel",
+      "upstreamKey": 4,
+      "key": 2973
     },
     {
       "source": "linarm",
@@ -5190,6 +5226,12 @@
       "app": "com.fenbi.android.zhaojiao",
       "upstreamKey": 1,
       "key": 821
+    },
+    {
+      "source": "linarm",
+      "app": "com.fenbi.android.yingyu",
+      "upstreamKey": 1,
+      "key": 2974
     },
     {
       "source": "linarm",
@@ -17240,7 +17282,7 @@
       "key": 2865
     }
   ],
-  "apps": 1020,
-  "appGroups": 2863,
+  "apps": 1025,
+  "appGroups": 2870,
   "globalGroups": 3
 }

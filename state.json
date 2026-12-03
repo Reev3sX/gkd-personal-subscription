@@ -1,5 +1,5 @@
 {
-  "next": 2968,
+  "next": 2975,
   "keys": {
     "[\"category\",\"linarm\",0]": 1,
     "[\"category\",\"linarm\",1]": 2,
@@ -2967,6 +2967,13 @@
     "[\"group\",\"linarm\",\"com.tencent.mobileqq\",25]": 2964,
     "[\"group\",\"linarm\",\"tv.danmaku.bili\",35]": 2965,
     "[\"group\",\"linarm\",\"com.kuaishou.nebula\",11]": 2966,
-    "[\"group\",\"linarm\",\"com.sina.weibo\",31]": 2967
+    "[\"group\",\"linarm\",\"com.sina.weibo\",31]": 2967,
+    "[\"group\",\"linarm\",\"dulang.chatai.can\",1]": 2968,
+    "[\"group\",\"linarm\",\"com.xlkj.international.sunri\",1]": 2969,
+    "[\"group\",\"linarm\",\"com.pangqing.weiqi101app\",1]": 2970,
+    "[\"group\",\"linarm\",\"com.xcgl.chengla\",1]": 2971,
+    "[\"group\",\"linarm\",\"com.kuangxiangciweimao.novel\",3]": 2972,
+    "[\"group\",\"linarm\",\"com.kuangxiangciweimao.novel\",4]": 2973,
+    "[\"group\",\"linarm\",\"com.fenbi.android.yingyu\",1]": 2974
   }
 }
