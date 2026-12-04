@@ -1,17 +1,17 @@
 {
-  "version": 42,
-  "contentHash": "25fe077cc8ab563c0a1f24ba0ebc8d08ec5a4bf047e7a2456d6396fcd350925c",
+  "version": 43,
+  "contentHash": "8903fcfbf8d66bd4ea4f355a3c5f246a320f356e00e5fe4a3e4a1856b8d31a2f",
   "sources": [
     {
       "key": "linarm",
       "repository": "Lin-arm/GKD_subscription",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 652,
+      "version": 653,
       "id": 667,
-      "apps": 1019,
-      "groups": 2558,
-      "kept": 2561,
+      "apps": 1020,
+      "groups": 2560,
+      "kept": 2563,
       "duplicatesRemoved": 0,
       "globalGroupsIgnored": 0
     },
@@ -8979,6 +8979,12 @@
     },
     {
       "source": "linarm",
+      "app": "com.android.packageinstaller",
+      "upstreamKey": 8,
+      "key": 2975
+    },
+    {
+      "source": "linarm",
       "app": "com.google.android.packageinstaller",
       "upstreamKey": 1,
       "key": 1425
@@ -13161,6 +13167,12 @@
     },
     {
       "source": "linarm",
+      "app": "com.wish.ycj",
+      "upstreamKey": 1,
+      "key": 2976
+    },
+    {
+      "source": "linarm",
       "app": "com.heytap.cloud",
       "upstreamKey": 1,
       "key": 2099
@@ -17282,7 +17294,7 @@
       "key": 2865
     }
   ],
-  "apps": 1025,
-  "appGroups": 2870,
+  "apps": 1026,
+  "appGroups": 2872,
   "globalGroups": 3
 }
