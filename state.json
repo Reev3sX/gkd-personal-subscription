@@ -1,5 +1,5 @@
 {
-  "next": 2977,
+  "next": 2980,
   "keys": {
     "[\"category\",\"linarm\",0]": 1,
     "[\"category\",\"linarm\",1]": 2,
@@ -2976,6 +2976,9 @@
     "[\"group\",\"linarm\",\"com.kuangxiangciweimao.novel\",4]": 2973,
     "[\"group\",\"linarm\",\"com.fenbi.android.yingyu\",1]": 2974,
     "[\"group\",\"linarm\",\"com.android.packageinstaller\",8]": 2975,
-    "[\"group\",\"linarm\",\"com.wish.ycj\",1]": 2976
+    "[\"group\",\"linarm\",\"com.wish.ycj\",1]": 2976,
+    "[\"group\",\"linarm\",\"com.xxwolo.cc5\",3]": 2977,
+    "[\"group\",\"linarm\",\"com.unicom.wopay\",0]": 2978,
+    "[\"group\",\"linarm\",\"com.tencent.androidqqmail\",-1]": 2979
   }
 }

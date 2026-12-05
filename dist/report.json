@@ -1,17 +1,17 @@
 {
-  "version": 43,
-  "contentHash": "8903fcfbf8d66bd4ea4f355a3c5f246a320f356e00e5fe4a3e4a1856b8d31a2f",
+  "version": 44,
+  "contentHash": "a7fdac50c5932d7bc2bbe7b9413548ab7ce660dccb77efc53dd6231e6384041e",
   "sources": [
     {
       "key": "linarm",
       "repository": "Lin-arm/GKD_subscription",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 653,
+      "version": 654,
       "id": 667,
-      "apps": 1020,
-      "groups": 2560,
-      "kept": 2563,
+      "apps": 1021,
+      "groups": 2563,
+      "kept": 2566,
       "duplicatesRemoved": 0,
       "globalGroupsIgnored": 0
     },
@@ -3576,6 +3576,12 @@
       "app": "com.xxwolo.cc5",
       "upstreamKey": 2,
       "key": 2953
+    },
+    {
+      "source": "linarm",
+      "app": "com.xxwolo.cc5",
+      "upstreamKey": 3,
+      "key": 2977
     },
     {
       "source": "linarm",
@@ -11049,6 +11055,12 @@
     },
     {
       "source": "linarm",
+      "app": "com.unicom.wopay",
+      "upstreamKey": 0,
+      "key": 2978
+    },
+    {
+      "source": "linarm",
       "app": "com.wujie.connect",
       "upstreamKey": 1,
       "key": 1752
@@ -15070,6 +15082,12 @@
     {
       "source": "linarm",
       "app": "com.tencent.androidqqmail",
+      "upstreamKey": -1,
+      "key": 2979
+    },
+    {
+      "source": "linarm",
+      "app": "com.tencent.androidqqmail",
       "upstreamKey": 0,
       "key": 2416
     },
@@ -17294,7 +17312,7 @@
       "key": 2865
     }
   ],
-  "apps": 1026,
-  "appGroups": 2872,
+  "apps": 1027,
+  "appGroups": 2875,
   "globalGroups": 3
 }
