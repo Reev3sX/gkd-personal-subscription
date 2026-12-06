@@ -1,13 +1,13 @@
 {
-  "version": 44,
-  "contentHash": "a7fdac50c5932d7bc2bbe7b9413548ab7ce660dccb77efc53dd6231e6384041e",
+  "version": 45,
+  "contentHash": "edaa576b1772046131733f3a711f9e8cd7327b5a257c0e72e76c460db4796999",
   "sources": [
     {
       "key": "linarm",
       "repository": "Lin-arm/GKD_subscription",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 654,
+      "version": 655,
       "id": 667,
       "apps": 1021,
       "groups": 2563,
@@ -24,8 +24,8 @@
       "id": 86,
       "apps": 72,
       "groups": 280,
-      "kept": 212,
-      "duplicatesRemoved": 68,
+      "kept": 213,
+      "duplicatesRemoved": 67,
       "globalGroupsIgnored": 9
     },
     {
@@ -15760,6 +15760,12 @@
     {
       "source": "aoguai",
       "app": "tv.danmaku.bili",
+      "upstreamKey": 11,
+      "key": 2549
+    },
+    {
+      "source": "aoguai",
+      "app": "tv.danmaku.bili",
       "upstreamKey": 20,
       "key": 2553
     },
@@ -17313,6 +17319,6 @@
     }
   ],
   "apps": 1027,
-  "appGroups": 2875,
+  "appGroups": 2876,
   "globalGroups": 3
 }
