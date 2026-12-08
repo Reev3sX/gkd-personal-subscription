@@ -1,13 +1,13 @@
 {
-  "version": 45,
-  "contentHash": "edaa576b1772046131733f3a711f9e8cd7327b5a257c0e72e76c460db4796999",
+  "version": 46,
+  "contentHash": "535a6718a659beae259476bbc0e424dd197cba885679d9c4aa3922816e5e87c6",
   "sources": [
     {
       "key": "linarm",
       "repository": "Lin-arm/GKD_subscription",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 655,
+      "version": 656,
       "id": 667,
       "apps": 1021,
       "groups": 2563,
@@ -24,8 +24,8 @@
       "id": 86,
       "apps": 72,
       "groups": 280,
-      "kept": 213,
-      "duplicatesRemoved": 67,
+      "kept": 215,
+      "duplicatesRemoved": 65,
       "globalGroupsIgnored": 9
     },
     {
@@ -15610,6 +15610,18 @@
     {
       "source": "aoguai",
       "app": "com.google.android.youtube",
+      "upstreamKey": 2,
+      "key": 2507
+    },
+    {
+      "source": "aoguai",
+      "app": "com.google.android.youtube",
+      "upstreamKey": 8,
+      "key": 2510
+    },
+    {
+      "source": "aoguai",
+      "app": "com.google.android.youtube",
       "upstreamKey": 9,
       "key": 2511
     },
@@ -17319,6 +17331,6 @@
     }
   ],
   "apps": 1027,
-  "appGroups": 2876,
+  "appGroups": 2878,
   "globalGroups": 3
 }
