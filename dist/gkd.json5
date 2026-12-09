@@ -2,7 +2,7 @@
   "id": 1846372051,
   "name": "GitHub",
   "author": "Reev3sX GitHub",
-  "version": 46,
+  "version": 47,
   "checkUpdateUrl": "./gkd.version.json5",
   "categories": [
     {
@@ -21361,7 +21361,7 @@
               ],
               "matches": [
                 "[id=\"android:id/content\"][height>prev.height.plus(100)] >n [id=\"android:id/content\"][height>500]",
-                "(@[clickable=true] > [visibleToUser=true][text^=\"展开\"][text$=\"回复\" || text$=\"更多\"]) || ([clickable=true][text=\"展开\"])"
+                "(@[clickable=true] > [visibleToUser=true][text^=\"展开\"][text$=\"回复\" || text$=\"更多\"]) || ([clickable=true][text=\"展开\"][visibleToUser=true])"
               ],
               "snapshotUrls": [
                 "https://i.gkd.li/i/35147917",
