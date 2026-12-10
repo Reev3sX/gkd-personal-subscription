@@ -1,5 +1,5 @@
 {
-  "next": 2980,
+  "next": 2981,
   "keys": {
     "[\"category\",\"linarm\",0]": 1,
     "[\"category\",\"linarm\",1]": 2,
@@ -2979,6 +2979,7 @@
     "[\"group\",\"linarm\",\"com.wish.ycj\",1]": 2976,
     "[\"group\",\"linarm\",\"com.xxwolo.cc5\",3]": 2977,
     "[\"group\",\"linarm\",\"com.unicom.wopay\",0]": 2978,
-    "[\"group\",\"linarm\",\"com.tencent.androidqqmail\",-1]": 2979
+    "[\"group\",\"linarm\",\"com.tencent.androidqqmail\",-1]": 2979,
+    "[\"group\",\"linarm\",\"com.youdao.dict\",11]": 2980
   }
 }

@@ -1,17 +1,17 @@
 {
-  "version": 47,
-  "contentHash": "5cbd834a01c43ba4d49ca5cee453ef254283adefec074eae9d498e0c50653cf3",
+  "version": 48,
+  "contentHash": "46dbf4541b8547215ac85e63c2b39f0c54a3a13287c8737e31ada9f8ce9e092a",
   "sources": [
     {
       "key": "linarm",
       "repository": "Lin-arm/GKD_subscription",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 657,
+      "version": 658,
       "id": 667,
       "apps": 1021,
-      "groups": 2563,
-      "kept": 2566,
+      "groups": 2564,
+      "kept": 2567,
       "duplicatesRemoved": 0,
       "globalGroupsIgnored": 0
     },
@@ -10431,6 +10431,12 @@
     },
     {
       "source": "linarm",
+      "app": "com.youdao.dict",
+      "upstreamKey": 11,
+      "key": 2980
+    },
+    {
+      "source": "linarm",
       "app": "com.netease.cloudmusic",
       "upstreamKey": 0,
       "key": 1659
@@ -17331,6 +17337,6 @@
     }
   ],
   "apps": 1027,
-  "appGroups": 2878,
+  "appGroups": 2879,
   "globalGroups": 3
 }
