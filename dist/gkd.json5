@@ -2,7 +2,7 @@
   "id": 1846372051,
   "name": "GitHub",
   "author": "Reev3sX GitHub",
-  "version": 48,
+  "version": 49,
   "checkUpdateUrl": "./gkd.version.json5",
   "categories": [
     {
@@ -22235,6 +22235,31 @@
       ]
     },
     {
+      "id": "com.eastmoney.android.choice",
+      "name": "Choice数据",
+      "groups": [
+        {
+          "key": 2983,
+          "name": "权限提示-通知权限",
+          "desc": "点击[下次再说]",
+          "matchTime": 10000,
+          "actionMaximum": 1,
+          "resetMatch": "app",
+          "rules": [
+            {
+              "fastQuery": true,
+              "activityIds": "com.eastmoney.android.module.launcher.internal.home.HomeActivity",
+              "matches": [
+                "[text*=\"通知\" || text*=\"消息\"][visibleToUser=true]",
+                "[text=\"下次再说\"][clickable=true]"
+              ],
+              "snapshotUrls": "https://i.gkd.li/i/36206171"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "com.eastmoney.android.fund",
       "name": "天天基金",
       "groups": [
@@ -43019,6 +43044,30 @@
               "activityIds": "com.ja.adx.qiming.ad.activity.InterstitialActivity",
               "matches": "[vid=\"qiming_widget_iv_close\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/24979391"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "com.oceanwing.soundcore",
+      "name": "安克影音",
+      "groups": [
+        {
+          "key": 2981,
+          "name": "权限提示-通知权限",
+          "matchTime": 10000,
+          "actionMaximum": 1,
+          "resetMatch": "app",
+          "rules": [
+            {
+              "fastQuery": true,
+              "activityIds": "com.oceanwing.soundcore.activity.SoundCoreMainActivity",
+              "matches": [
+                "[vid=\"tvContent\"][text*=\"通知权限\"]",
+                "[vid=\"tvCommonNegative\"][text=\"取消\"][visibleToUser=true]"
+              ],
+              "snapshotUrls": "https://i.gkd.li/i/36206231"
             }
           ]
         }
@@ -77106,6 +77155,23 @@
               "matches": "@[clickable=true] > [desc=\"关闭暂停页\"] + Button",
               "snapshotUrls": "https://i.gkd.li/i/35617837",
               "exampleUrls": "https://e.gkd.li/6caaac84-332b-4027-8f43-28cbf717c409"
+            }
+          ]
+        },
+        {
+          "key": 2982,
+          "name": "局部广告-视频页直播预约横幅",
+          "desc": "关闭视频页中的直播预约横幅",
+          "rules": [
+            {
+              "fastQuery": true,
+              "activityIds": "com.bilibili.ship.theseus.detail.UnitedBizDetailsActivity",
+              "matches": "[text*=\"直播\"] +n [text=\"立即预约\"] +n [vid=\"close\"][clickable=true]",
+              "snapshotUrls": [
+                "https://i.gkd.li/i/36207930",
+                "https://i.gkd.li/i/36207988"
+              ],
+              "exampleUrls": "https://e.gkd.li/66b0381d-5735-47c7-a852-fbd0abe254b2"
             }
           ]
         },

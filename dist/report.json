@@ -1,17 +1,17 @@
 {
-  "version": 48,
-  "contentHash": "46dbf4541b8547215ac85e63c2b39f0c54a3a13287c8737e31ada9f8ce9e092a",
+  "version": 49,
+  "contentHash": "046c56fc5f525cc39ae869937a8b662f011f597aeb99ab91e1cfe3d772ceadc4",
   "sources": [
     {
       "key": "linarm",
       "repository": "Lin-arm/GKD_subscription",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 658,
+      "version": 659,
       "id": 667,
-      "apps": 1021,
-      "groups": 2564,
-      "kept": 2567,
+      "apps": 1023,
+      "groups": 2567,
+      "kept": 2570,
       "duplicatesRemoved": 0,
       "globalGroupsIgnored": 0
     },
@@ -2649,6 +2649,12 @@
     },
     {
       "source": "linarm",
+      "app": "com.oceanwing.soundcore",
+      "upstreamKey": 1,
+      "key": 2981
+    },
+    {
+      "source": "linarm",
       "app": "com.miui.securitycenter",
       "upstreamKey": 10,
       "key": 413
@@ -3378,6 +3384,12 @@
       "app": "tv.danmaku.bili",
       "upstreamKey": 35,
       "key": 2965
+    },
+    {
+      "source": "linarm",
+      "app": "tv.danmaku.bili",
+      "upstreamKey": 36,
+      "key": 2982
     },
     {
       "source": "linarm",
@@ -14613,6 +14625,12 @@
     },
     {
       "source": "linarm",
+      "app": "com.eastmoney.android.choice",
+      "upstreamKey": 1,
+      "key": 2983
+    },
+    {
+      "source": "linarm",
       "app": "com.viva.time_todo",
       "upstreamKey": 1,
       "key": 2337
@@ -17336,7 +17354,7 @@
       "key": 2865
     }
   ],
-  "apps": 1027,
-  "appGroups": 2879,
+  "apps": 1029,
+  "appGroups": 2882,
   "globalGroups": 3
 }
