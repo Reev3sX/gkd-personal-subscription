@@ -1,17 +1,17 @@
 {
-  "version": 49,
-  "contentHash": "046c56fc5f525cc39ae869937a8b662f011f597aeb99ab91e1cfe3d772ceadc4",
+  "version": 50,
+  "contentHash": "22f9f851f148cd8da153307f4c69a6bcfaad75ee344b10364672df67ac08799e",
   "sources": [
     {
       "key": "linarm",
       "repository": "Lin-arm/GKD_subscription",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 659,
+      "version": 660,
       "id": 667,
       "apps": 1023,
-      "groups": 2567,
-      "kept": 2570,
+      "groups": 2568,
+      "kept": 2571,
       "duplicatesRemoved": 0,
       "globalGroupsIgnored": 0
     },
@@ -13749,6 +13749,12 @@
     },
     {
       "source": "linarm",
+      "app": "com.eg.android.AlipayGphone",
+      "upstreamKey": 36,
+      "key": 2984
+    },
+    {
+      "source": "linarm",
       "app": "pansong291.xposed.quickenergy.repair",
       "upstreamKey": 1,
       "key": 2190
@@ -17355,6 +17361,6 @@
     }
   ],
   "apps": 1029,
-  "appGroups": 2882,
+  "appGroups": 2883,
   "globalGroups": 3
 }
