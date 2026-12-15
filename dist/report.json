@@ -1,17 +1,17 @@
 {
-  "version": 52,
-  "contentHash": "d9924ba84eeda0dd17997cef668b374b069064cd1efb443b9a044396ce240aa6",
+  "version": 53,
+  "contentHash": "7b8fb44b21b8dfd1c41d1f16c47ea6e383b639b7bf29ad4ef7a4310b8fe358f1",
   "sources": [
     {
       "key": "linarm",
       "repository": "Lin-arm/GKD_subscription",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 662,
+      "version": 663,
       "id": 667,
-      "apps": 1023,
-      "groups": 2568,
-      "kept": 2571,
+      "apps": 1024,
+      "groups": 2573,
+      "kept": 2576,
       "duplicatesRemoved": 0,
       "globalGroupsIgnored": 0
     },
@@ -1806,6 +1806,12 @@
       "app": "com.v2ray.ang",
       "upstreamKey": 2,
       "key": 287
+    },
+    {
+      "source": "linarm",
+      "app": "com.ai.venice",
+      "upstreamKey": 1,
+      "key": 2985
     },
     {
       "source": "linarm",
@@ -4458,6 +4464,18 @@
       "app": "com.ss.android.ugc.lifeservices",
       "upstreamKey": 1,
       "key": 698
+    },
+    {
+      "source": "linarm",
+      "app": "com.ss.android.ugc.lifeservices",
+      "upstreamKey": 2,
+      "key": 2986
+    },
+    {
+      "source": "linarm",
+      "app": "com.ss.android.ugc.lifeservices",
+      "upstreamKey": 3,
+      "key": 2987
     },
     {
       "source": "linarm",
@@ -11307,6 +11325,12 @@
     },
     {
       "source": "linarm",
+      "app": "com.xiachufang",
+      "upstreamKey": 3,
+      "key": 2988
+    },
+    {
+      "source": "linarm",
       "app": "com.wan.tools",
       "upstreamKey": 1,
       "key": 1789
@@ -11706,6 +11730,12 @@
       "app": "com.xingin.xhs",
       "upstreamKey": 20,
       "key": 2930
+    },
+    {
+      "source": "linarm",
+      "app": "com.xingin.xhs",
+      "upstreamKey": 21,
+      "key": 2989
     },
     {
       "source": "linarm",
@@ -17360,7 +17390,7 @@
       "key": 2865
     }
   ],
-  "apps": 1029,
-  "appGroups": 2883,
+  "apps": 1030,
+  "appGroups": 2888,
   "globalGroups": 3
 }
