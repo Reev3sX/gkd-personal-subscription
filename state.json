@@ -1,5 +1,5 @@
 {
-  "next": 2990,
+  "next": 2992,
   "keys": {
     "[\"category\",\"linarm\",0]": 1,
     "[\"category\",\"linarm\",1]": 2,
@@ -2989,6 +2989,8 @@
     "[\"group\",\"linarm\",\"com.ss.android.ugc.lifeservices\",2]": 2986,
     "[\"group\",\"linarm\",\"com.ss.android.ugc.lifeservices\",3]": 2987,
     "[\"group\",\"linarm\",\"com.xiachufang\",3]": 2988,
-    "[\"group\",\"linarm\",\"com.xingin.xhs\",21]": 2989
+    "[\"group\",\"linarm\",\"com.xingin.xhs\",21]": 2989,
+    "[\"group\",\"linarm\",\"com.android.packageinstaller\",9]": 2990,
+    "[\"group\",\"linarm\",\"com.xingin.xhs\",22]": 2991
   }
 }
