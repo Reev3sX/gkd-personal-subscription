@@ -1,5 +1,5 @@
 {
-  "next": 2992,
+  "next": 2998,
   "keys": {
     "[\"category\",\"linarm\",0]": 1,
     "[\"category\",\"linarm\",1]": 2,
@@ -2991,6 +2991,12 @@
     "[\"group\",\"linarm\",\"com.xiachufang\",3]": 2988,
     "[\"group\",\"linarm\",\"com.xingin.xhs\",21]": 2989,
     "[\"group\",\"linarm\",\"com.android.packageinstaller\",9]": 2990,
-    "[\"group\",\"linarm\",\"com.xingin.xhs\",22]": 2991
+    "[\"group\",\"linarm\",\"com.xingin.xhs\",22]": 2991,
+    "[\"group\",\"linarm\",\"com.kylin.read\",1]": 2992,
+    "[\"group\",\"linarm\",\"com.hihonor.appmarket\",6]": 2993,
+    "[\"group\",\"linarm\",\"com.sina.weibo\",32]": 2994,
+    "[\"group\",\"linarm\",\"com.sina.weibo\",33]": 2995,
+    "[\"group\",\"linarm\",\"com.xiaomi.market\",17]": 2996,
+    "[\"group\",\"yanmuq\",\"com.huawei.appmarket\",6]": 2997
   }
 }

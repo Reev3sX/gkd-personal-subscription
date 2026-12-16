@@ -2,7 +2,7 @@
   "id": 1846372051,
   "name": "GitHub",
   "author": "Reev3sX GitHub",
-  "version": 54,
+  "version": 55,
   "checkUpdateUrl": "./gkd.version.json5",
   "categories": [
     {
@@ -5898,7 +5898,7 @@
           "key": 2910,
           "name": "补充·言木七｜限时-应用提示-取消安装确认",
           "enable": true,
-          "desc": "点击取消",
+          "desc": "询问是否取消安装时，点击右侧[取消]",
           "fastQuery": true,
           "matchTime": 20000,
           "actionMaximum": 1,
@@ -5912,8 +5912,14 @@
                 "[id=\"android:id/message\"][text=\"您确定要取消安装吗?\"]",
                 "[id=\"android:id/button1\"][text=\"取消\"][clickable=true][visibleToUser=true]"
               ],
-              "snapshotUrls": "https://i.gkd.li/i/34300807",
-              "exampleUrls": "https://raw.githubusercontent.com/yanmuq/muqi_gkd/main/assets/screenshots/34300807.png"
+              "snapshotUrls": [
+                "https://i.gkd.li/i/34300807",
+                "https://i.gkd.li/i/36263316"
+              ],
+              "exampleUrls": [
+                "https://raw.githubusercontent.com/yanmuq/muqi_gkd/main/assets/screenshots/34300807.png",
+                "https://e.gkd.li/875308ff-2800-4080-a8b0-bc3991dd11b8"
+              ]
             }
           ]
         }
@@ -10424,7 +10430,7 @@
           "fastQuery": true,
           "actionMaximum": 1,
           "order": -10,
-          "matchDelay": 1500,
+          "matchDelay": 4500,
           "matchTime": 5000,
           "resetMatch": "app",
           "rules": [
@@ -12896,7 +12902,8 @@
           "activityIds": [
             ".tblauncher.MainTabActivity",
             ".pb.pb.main.PbActivity",
-            ".forum.ForumActivity"
+            ".forum.ForumActivity",
+            ".LogoActivity"
           ],
           "rules": [
             {
@@ -13018,7 +13025,7 @@
                 9
               ],
               "name": "②点击[不感兴趣]",
-              "matches": "@View[clickable=true][visibleToUser=true] - [text^=\"选择不喜欢\"]",
+              "matches": "@View[clickable=true][visibleToUser=true] - [text^=\"选择不喜欢\" || text^=\"对这条内容不太满意\"]",
               "exampleUrls": [
                 "https://e.gkd.li/67a159e7-59ea-45f6-909c-7a681c4d3838",
                 "https://e.gkd.li/5f9ebe98-dfd1-41a4-bb93-b1a45aa00549"
@@ -13026,7 +13033,8 @@
               "snapshotUrls": [
                 "https://i.gkd.li/i/16595134",
                 "https://i.gkd.li/i/16595511",
-                "https://i.gkd.li/i/16595113"
+                "https://i.gkd.li/i/16595113",
+                "https://i.gkd.li/i/36399733"
               ]
             },
             {
@@ -20993,6 +21001,17 @@
               "activityIds": ".pages.main.MainFragmentActivity",
               "matches": "@ImageView[desc*=\"close\"] <n View < View <2 View < ComposeView < [id=\"android:id/content\"]",
               "snapshotUrls": "https://i.gkd.li/i/35824585"
+            },
+            {
+              "key": 10,
+              "name": "坐标点击[x]掉电商惊喜券",
+              "activityIds": ".pages.main.MainFragmentActivity",
+              "position": {
+                "left": "width * 0.5",
+                "bottom": "height * 0.0469"
+              },
+              "matches": "@ViewGroup[visibleToUser=true][childCount=0][width>500] < [childCount=1] < [childCount=1] < [childCount=1] < ViewFactoryHolder[childCount=1] < View[childCount=1] < ComposeView[childCount=1] < [childCount=1] < [id=\"android:id/content\"][childCount=1]",
+              "snapshotUrls": "https://i.gkd.li/i/36386961"
             }
           ]
         },
@@ -28605,6 +28624,35 @@
               "exampleUrls": "https://e.gkd.li/f7626132-4702-4cd4-b036-88935f45734d"
             }
           ]
+        },
+        {
+          "key": 2993,
+          "name": "功能类-安装应用时自动[忽略]安全检测",
+          "desc": "①点击[忽略检测] ②确认[忽略]",
+          "fastQuery": true,
+          "actionMaximum": 1,
+          "activityIds": ".biz_safety_check_core.activity.RiskAppDetailActivityV2",
+          "rules": [
+            {
+              "key": 1,
+              "name": "①点击[忽略检测]",
+              "matches": [
+                "[text*=\"未经荣耀安全审核\"][visibleToUser=true]",
+                "[text=\"忽略检测\"][clickable=true]"
+              ],
+              "snapshotUrls": "https://i.gkd.li/i/36381785"
+            },
+            {
+              "key": 2,
+              "preKeys": [
+                1
+              ],
+              "name": "②确认[忽略]",
+              "matches": "[text=\"忽略\"][clickable=true]",
+              "snapshotUrls": "https://i.gkd.li/i/36381770",
+              "exampleUrls": "https://e.gkd.li/b2b9a55d-debc-4a00-8492-9c1a35c61f02"
+            }
+          ]
         }
       ]
     },
@@ -29827,6 +29875,27 @@
               "matches": "[vid=\"close_icon\"]",
               "exampleUrls": "https://m.gkd.li/57941037/13a31ae0-10c8-49bc-9154-363498237eff",
               "snapshotUrls": "https://i.gkd.li/i/15523964"
+            }
+          ]
+        },
+        {
+          "key": 2997,
+          "name": "补充·言木七｜持续-更新提示-天气",
+          "enable": true,
+          "desc": "天气提示发现新版本时点击[以后再说]",
+          "fastQuery": true,
+          "activityIds": ".service.thirdupdate.ThirdUpdateActivity",
+          "actionMaximum": 1,
+          "resetMatch": "match",
+          "rules": [
+            {
+              "matches": [
+                "[vid=\"name_textview\"][text=\"天气\"]",
+                "[id=\"android:id/alertTitle\"][text=\"发现新版本\"]",
+                "[id=\"android:id/button2\"][text=\"以后再说\"][clickable=true][visibleToUser=true]"
+              ],
+              "snapshotUrls": "https://i.gkd.li/i/36263294",
+              "exampleUrls": "https://e.gkd.li/532871e8-0c10-4859-ae9b-b6343f9f19ca"
             }
           ]
         }
@@ -34445,17 +34514,19 @@
           "fastQuery": true,
           "activityIds": [
             ".activity.manyquestionsearch.activity.PicManySearchActivity",
-            ".picturesearch.pages.whole.PicManySearchNewV3Activity"
+            ".picturesearch.pages.whole.PicManySearchNewV3Activity",
+            ".picturesearch.pages.whole.PicManySearchPortraitResultV3Activity"
           ],
           "rules": [
             {
               "key": 1,
               "name": "①点击[关闭]",
-              "matches": "[width>700][height<300] >(2,3) [text=\"关闭\"][clickable=true]",
+              "matches": "[childCount=2] >(2,3) [text=\"关闭\"][clickable=true]",
               "snapshotUrls": [
                 "https://i.gkd.li/i/33854308",
                 "https://i.gkd.li/i/34192315",
-                "https://i.gkd.li/i/35073276"
+                "https://i.gkd.li/i/35073276",
+                "https://i.gkd.li/i/36416580"
               ],
               "exampleUrls": "https://e.gkd.li/e81f7bbd-a5ce-4b57-b09a-185bd9529c9d"
             },
@@ -34466,7 +34537,10 @@
               ],
               "name": "②点击[知道了]",
               "matches": "[text=\"知道了\"][clickable=true]",
-              "snapshotUrls": "https://i.gkd.li/i/34192316",
+              "snapshotUrls": [
+                "https://i.gkd.li/i/34192316",
+                "https://i.gkd.li/i/36416593"
+              ],
               "exampleUrls": "https://e.gkd.li/fc3499a7-a8a7-4b7d-9f47-71814bf7e811"
             }
           ]
@@ -35626,6 +35700,37 @@
               "activityIds": ".promotion.AdDialogActivity",
               "matches": "[vid=\"icClose\"]",
               "snapshotUrls": "https://i.gkd.li/i/12840924"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "com.kylin.read",
+      "name": "红果免费漫剧",
+      "groups": [
+        {
+          "key": 2992,
+          "name": "功能类-[上滑]继续观看剧集",
+          "desc": "出现 广告 时上滑跳过",
+          "rules": [
+            {
+              "fastQuery": true,
+              "activityIds": "com.dragon.read.component.shortvideo.impl.fullscreen.ShortSeriesLandActivity",
+              "swipeArg": {
+                "start": {
+                  "x": "screenWidth/2",
+                  "y": "screenHeight * 0.7"
+                },
+                "end": {
+                  "x": "screenWidth/2",
+                  "y": "screenHeight * 0.3"
+                },
+                "duration": 200
+              },
+              "matches": "@[desc=\"广告\"][visibleToUser=true] < [index=parent.childCount.minus(1)] <n ViewGroup < FrameLayout < FrameLayout < * < [vid=\"container\"]",
+              "snapshotUrls": "https://i.gkd.li/i/36392050",
+              "exampleUrls": "https://e.gkd.li/090a6c08-9e4b-4544-810f-b0283fc5abeb"
             }
           ]
         }
@@ -49035,6 +49140,34 @@
               "matches": "@TextView <3 View < View <2 WebView[text=\"用户任务中心\"] < WebView < [vid=\"webview_container\"]",
               "snapshotUrls": "https://i.gkd.li/i/35618150",
               "exampleUrls": "https://e.gkd.li/d1c32315-a360-440d-8a87-d0e810a01377"
+            }
+          ]
+        },
+        {
+          "key": 2994,
+          "name": "全屏广告-超话头衔收集瓶弹窗",
+          "desc": "点击×掉",
+          "rules": [
+            {
+              "fastQuery": true,
+              "activityIds": ".page.ProfileInfoActivity",
+              "matches": "@[clickable=true][childCount=1][width<120 && height<120] <2 [vid=\"pd_mullottie_content\"]",
+              "snapshotUrls": "https://i.gkd.li/i/35876279",
+              "exampleUrls": "https://e.gkd.li/6b901a1b-9664-46d1-8ba3-02697116cc81"
+            }
+          ]
+        },
+        {
+          "key": 2995,
+          "name": "全屏广告-优质博主推荐弹窗",
+          "desc": "点击×掉",
+          "rules": [
+            {
+              "fastQuery": true,
+              "activityIds": ".page.recommend.AccountRecommendActivity",
+              "matches": "@Button[vid=\"recommend_close_activity\"][clickable=true][width<160 && height<160]",
+              "snapshotUrls": "https://i.gkd.li/i/36386968",
+              "exampleUrls": "https://e.gkd.li/f1d81d1d-17f6-40b8-8a66-5a78c7872295"
             }
           ]
         }
@@ -65373,6 +65506,21 @@
               ],
               "matches": "@[clickable=true] >2 [text=\"应用升级\"]",
               "snapshotUrls": "https://i.gkd.li/i/26096406"
+            }
+          ]
+        },
+        {
+          "key": 2996,
+          "name": "功能类-自动[展开]更新内容",
+          "desc": "应用升级页面, 点击[展开]",
+          "rules": [
+            {
+              "fastQuery": true,
+              "actionCd": 300,
+              "activityIds": ".ui.UpdateListActivity",
+              "matches": "[vid=\"expand_button\"][clickable=true]",
+              "snapshotUrls": "https://i.gkd.li/i/36413165",
+              "exampleUrls": "https://e.gkd.li/bde48ace-55d1-4d1c-bd8f-70e41e10a514"
             }
           ]
         },

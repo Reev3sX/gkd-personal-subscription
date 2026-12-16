@@ -1,17 +1,17 @@
 {
-  "version": 54,
-  "contentHash": "b386b8d3bc7183db3c81f315ab4b65c331ec957a1a87bfdcab5ac5cadbaed68d",
+  "version": 55,
+  "contentHash": "c723318f6a3e7698643adbdc959a0eba66636777c56cbe16e580a922a9ace94c",
   "sources": [
     {
       "key": "linarm",
       "repository": "Lin-arm/GKD_subscription",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 664,
+      "version": 665,
       "id": 667,
-      "apps": 1024,
-      "groups": 2575,
-      "kept": 2578,
+      "apps": 1025,
+      "groups": 2580,
+      "kept": 2583,
       "duplicatesRemoved": 0,
       "globalGroupsIgnored": 0
     },
@@ -33,11 +33,11 @@
       "repository": "yanmuq/muqi_gkd",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 54,
+      "version": 55,
       "id": 808,
       "apps": 35,
-      "groups": 117,
-      "kept": 100,
+      "groups": 118,
+      "kept": 101,
       "duplicatesRemoved": 17,
       "globalGroupsIgnored": 0
     }
@@ -5775,6 +5775,12 @@
     },
     {
       "source": "linarm",
+      "app": "com.kylin.read",
+      "upstreamKey": 1,
+      "key": 2992
+    },
+    {
+      "source": "linarm",
       "app": "com.redfinger.app",
       "upstreamKey": 1,
       "key": 900
@@ -8937,6 +8943,12 @@
     },
     {
       "source": "linarm",
+      "app": "com.hihonor.appmarket",
+      "upstreamKey": 6,
+      "key": 2993
+    },
+    {
+      "source": "linarm",
       "app": "com.hihonor.health",
       "upstreamKey": 1,
       "key": 1415
@@ -10665,6 +10677,18 @@
     },
     {
       "source": "linarm",
+      "app": "com.sina.weibo",
+      "upstreamKey": 32,
+      "key": 2994
+    },
+    {
+      "source": "linarm",
+      "app": "com.sina.weibo",
+      "upstreamKey": 33,
+      "key": 2995
+    },
+    {
+      "source": "linarm",
       "app": "com.sina.weibolite",
       "upstreamKey": 1,
       "key": 1683
@@ -12012,6 +12036,12 @@
       "app": "com.xiaomi.market",
       "upstreamKey": 16,
       "key": 1896
+    },
+    {
+      "source": "linarm",
+      "app": "com.xiaomi.market",
+      "upstreamKey": 17,
+      "key": 2996
     },
     {
       "source": "linarm",
@@ -17001,6 +17031,12 @@
     },
     {
       "source": "yanmuq",
+      "app": "com.huawei.appmarket",
+      "upstreamKey": 6,
+      "key": 2997
+    },
+    {
+      "source": "yanmuq",
       "app": "com.huawei.health",
       "upstreamKey": 0,
       "key": 2792
@@ -17402,7 +17438,7 @@
       "key": 2865
     }
   ],
-  "apps": 1030,
-  "appGroups": 2890,
+  "apps": 1031,
+  "appGroups": 2896,
   "globalGroups": 3
 }
