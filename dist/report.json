@@ -1,6 +1,6 @@
 {
-  "version": 56,
-  "contentHash": "613135c084d2bc7f1dee65d6a8ce4af3401807001f2b445a1b3bc3036a9612fc",
+  "version": 57,
+  "contentHash": "0d73f69ad5bcae82093dde28a527f2462bfe3feaa126cb8632af25621377794e",
   "sources": [
     {
       "key": "linarm",
@@ -33,7 +33,7 @@
       "repository": "yanmuq/muqi_gkd",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 55,
+      "version": 56,
       "id": 808,
       "apps": 35,
       "groups": 118,

@@ -2,7 +2,7 @@
   "id": 1846372051,
   "name": "GitHub",
   "author": "Reev3sX GitHub",
-  "version": 56,
+  "version": 57,
   "checkUpdateUrl": "./gkd.version.json5",
   "categories": [
     {
@@ -29884,6 +29884,7 @@
           "enable": true,
           "desc": "天气提示发现新版本时点击[以后再说]",
           "fastQuery": true,
+          "matchRoot": true,
           "activityIds": ".service.thirdupdate.ThirdUpdateActivity",
           "actionMaximum": 1,
           "resetMatch": "match",
