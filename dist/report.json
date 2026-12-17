@@ -1,17 +1,17 @@
 {
-  "version": 55,
-  "contentHash": "c723318f6a3e7698643adbdc959a0eba66636777c56cbe16e580a922a9ace94c",
+  "version": 56,
+  "contentHash": "613135c084d2bc7f1dee65d6a8ce4af3401807001f2b445a1b3bc3036a9612fc",
   "sources": [
     {
       "key": "linarm",
       "repository": "Lin-arm/GKD_subscription",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 665,
+      "version": 666,
       "id": 667,
       "apps": 1025,
-      "groups": 2580,
-      "kept": 2583,
+      "groups": 2581,
+      "kept": 2584,
       "duplicatesRemoved": 0,
       "globalGroupsIgnored": 0
     },
@@ -4476,6 +4476,12 @@
       "app": "com.ss.android.ugc.lifeservices",
       "upstreamKey": 3,
       "key": 2987
+    },
+    {
+      "source": "linarm",
+      "app": "com.ss.android.ugc.lifeservices",
+      "upstreamKey": 4,
+      "key": 2998
     },
     {
       "source": "linarm",
@@ -17439,6 +17445,6 @@
     }
   ],
   "apps": 1031,
-  "appGroups": 2896,
+  "appGroups": 2897,
   "globalGroups": 3
 }
