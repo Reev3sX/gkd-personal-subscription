@@ -1,5 +1,5 @@
 {
-  "next": 2999,
+  "next": 3001,
   "keys": {
     "[\"category\",\"linarm\",0]": 1,
     "[\"category\",\"linarm\",1]": 2,
@@ -2998,6 +2998,8 @@
     "[\"group\",\"linarm\",\"com.sina.weibo\",33]": 2995,
     "[\"group\",\"linarm\",\"com.xiaomi.market\",17]": 2996,
     "[\"group\",\"yanmuq\",\"com.huawei.appmarket\",6]": 2997,
-    "[\"group\",\"linarm\",\"com.ss.android.ugc.lifeservices\",4]": 2998
+    "[\"group\",\"linarm\",\"com.ss.android.ugc.lifeservices\",4]": 2998,
+    "[\"group\",\"linarm\",\"org.breezyweather\",1]": 2999,
+    "[\"group\",\"linarm\",\"com.greenpoint.android.mc10086.activity\",3]": 3000
   }
 }

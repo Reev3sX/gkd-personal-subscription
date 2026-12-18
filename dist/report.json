@@ -1,17 +1,17 @@
 {
-  "version": 57,
-  "contentHash": "0d73f69ad5bcae82093dde28a527f2462bfe3feaa126cb8632af25621377794e",
+  "version": 58,
+  "contentHash": "800f6951b628d2d2310fc63aab82adc4ebed473bf6ead3a5633499a0868d1819",
   "sources": [
     {
       "key": "linarm",
       "repository": "Lin-arm/GKD_subscription",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 666,
+      "version": 667,
       "id": 667,
-      "apps": 1025,
-      "groups": 2581,
-      "kept": 2584,
+      "apps": 1026,
+      "groups": 2583,
+      "kept": 2586,
       "duplicatesRemoved": 0,
       "globalGroupsIgnored": 0
     },
@@ -300,6 +300,12 @@
       "app": "com.danlan.xiaolan",
       "upstreamKey": 3,
       "key": 2333
+    },
+    {
+      "source": "linarm",
+      "app": "org.breezyweather",
+      "upstreamKey": 1,
+      "key": 2999
     },
     {
       "source": "linarm",
@@ -14296,6 +14302,12 @@
     {
       "source": "linarm",
       "app": "com.greenpoint.android.mc10086.activity",
+      "upstreamKey": 3,
+      "key": 3000
+    },
+    {
+      "source": "linarm",
+      "app": "com.greenpoint.android.mc10086.activity",
       "upstreamKey": 10,
       "key": 2267
     },
@@ -17444,7 +17456,7 @@
       "key": 2865
     }
   ],
-  "apps": 1031,
-  "appGroups": 2897,
+  "apps": 1032,
+  "appGroups": 2899,
   "globalGroups": 3
 }
